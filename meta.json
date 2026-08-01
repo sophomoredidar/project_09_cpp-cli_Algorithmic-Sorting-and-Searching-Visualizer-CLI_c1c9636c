@@ -1,0 +1,123 @@
+{
+    "project_type": "Algorithmic Sorting and Searching Visualizer (CLI)",
+    "architecture": {
+        "name": "cpp-cli",
+        "stack": "Modern C++ console application, modular functions"
+    },
+    "model": "kwangsuklee/Qwen3.5-9B.Q4_K_M-Claude-4.6-Opus-Reasoning-Distilled-v2",
+    "temperature": 0.3,
+    "timestamp": "2026-07-30T18:53:00.223577Z",
+    "file_plan": [
+        {
+            "filename": "main.cpp",
+            "purpose": "Entry point containing CLI argument parsing, application initialization, and main execution loop"
+        },
+        {
+            "filename": "include/algorithm.hpp",
+            "purpose": "Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)"
+        },
+        {
+            "filename": "src/sorting/bubble_sort.cpp",
+            "purpose": "Implementation of bubble sort with step-by-step visualization hooks"
+        },
+        {
+            "filename": "src/sorting/quick_sort.cpp",
+            "purpose": "Implementation of quicksort algorithm with recursive call tracking for visualization"
+        },
+        {
+            "filename": "src/sorting/merge_sort.cpp",
+            "purpose": "Implementation of merge sort with divide/conquer state capture"
+        },
+        {
+            "filename": "src/searching/binary_search.cpp",
+            "purpose": "Binary search implementation with comparison logging"
+        },
+        {
+            "filename": "src/searching/linear_search.cpp",
+            "purpose": "Linear search implementation for educational demonstration"
+        },
+        {
+            "filename": "include/visualizer.hpp",
+            "purpose": "Header defining visualization interface, color codes, and output formatting functions"
+        },
+        {
+            "filename": "src/output/console_renderer.cpp",
+            "purpose": "Console rendering logic with ANSI escape sequences for colored step-by-step visualizations"
+        },
+        {
+            "filename": "src/data/array_manager.cpp",
+            "purpose": "Manages input data arrays including generation of test datasets from command line arguments"
+        },
+        {
+            "filename": "include/config.hpp",
+            "purpose": "Configuration constants: default array sizes, animation delays, output verbosity levels"
+        },
+        {
+            "filename": "CMakeLists.txt",
+            "purpose": "Build configuration for compiling the modular C++ project with proper include paths"
+        }
+    ],
+    "files": {
+        "main.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: main.cpp\nPurpose: Entry point containing CLI argument parsing, application initialization, and main execution loop\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "include/algorithm.hpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: include/algorithm.hpp\nPurpose: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/sorting/bubble_sort.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: src/sorting/bubble_sort.cpp\nPurpose: Implementation of bubble sort with step-by-step visualization hooks\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/sorting/quick_sort.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: src/sorting/quick_sort.cpp\nPurpose: Implementation of quicksort algorithm with recursive call tracking for visualization\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/sorting/merge_sort.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: src/sorting/merge_sort.cpp\nPurpose: Implementation of merge sort with divide/conquer state capture\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/searching/binary_search.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: src/searching/binary_search.cpp\nPurpose: Binary search implementation with comparison logging\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/searching/linear_search.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: src/searching/linear_search.cpp\nPurpose: Linear search implementation for educational demonstration\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "include/visualizer.hpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: include/visualizer.hpp\nPurpose: Header defining visualization interface, color codes, and output formatting functions\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/output/console_renderer.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: src/output/console_renderer.cpp\nPurpose: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/data/array_manager.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: src/data/array_manager.cpp\nPurpose: Manages input data arrays including generation of test datasets from command line arguments\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "include/config.hpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: include/config.hpp\nPurpose: Configuration constants: default array sizes, animation delays, output verbosity levels\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "CMakeLists.txt": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: Algorithmic Sorting and Searching Visualizer (CLI)\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- main.cpp: Entry point containing CLI argument parsing, application initialization, and main execution loop\n- include/algorithm.hpp: Header declaring all sorting algorithm function signatures (bubble sort, quicksort, mergesort, etc.)\n- src/sorting/bubble_sort.cpp: Implementation of bubble sort with step-by-step visualization hooks\n- src/sorting/quick_sort.cpp: Implementation of quicksort algorithm with recursive call tracking for visualization\n- src/sorting/merge_sort.cpp: Implementation of merge sort with divide/conquer state capture\n- src/searching/binary_search.cpp: Binary search implementation with comparison logging\n- src/searching/linear_search.cpp: Linear search implementation for educational demonstration\n- include/visualizer.hpp: Header defining visualization interface, color codes, and output formatting functions\n- src/output/console_renderer.cpp: Console rendering logic with ANSI escape sequences for colored step-by-step visualizations\n- src/data/array_manager.cpp: Manages input data arrays including generation of test datasets from command line arguments\n- include/config.hpp: Configuration constants: default array sizes, animation delays, output verbosity levels\n- CMakeLists.txt: Build configuration for compiling the modular C++ project with proper include paths\n\nGenerate the complete content for: CMakeLists.txt\nPurpose: Build configuration for compiling the modular C++ project with proper include paths\n\nOutput ONLY the raw file content. Start with the first line of code."
+        }
+    },
+    "status": "success"
+}
